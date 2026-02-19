@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Luxury Wedding Palette */
+  /* Gold */
+  --primary: 43 74% 49%;
+  --primary-foreground: 0 0% 100%;
+  
+  /* Deep Rich Black/Dark Gray */
+  --secondary: 0 0% 13%;
+  --secondary-foreground: 43 74% 66%;
+
+  /* Soft Beige/Cream */
+  --muted: 36 33% 97%;
+  --muted-foreground: 25 5% 45%;
+
+  /* White/Off-white */
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+
+  /* Accents */
+  --accent: 43 74% 95%;
+  --accent-foreground: 43 74% 35%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 43 30% 90%;
+  --input: 43 30% 90%;
+  --ring: 43 74% 49%;
+
+  --radius: 0rem; /* Sharp edges for classic luxury */
+
+  --font-display: 'Cinzel', serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+.dark {
+  /* Inverted luxury palette for dark mode support if needed, though wedding sites usually stay light */
+  --background: 0 0% 8%;
+  --foreground: 36 33% 97%;
+  --primary: 43 74% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 36 33% 97%;
+  --secondary-foreground: 0 0% 13%;
+  --muted: 0 0% 15%;
+  --muted-foreground: 36 10% 70%;
+  --accent: 0 0% 15%;
+  --accent-foreground: 43 74% 49%;
+  --border: 0 0% 20%;
+  --input: 0 0% 20%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-tight;
+  }
+  
+  .font-serif-text {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer components {
+  .container-padding {
+    @apply px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+  }
+  
+  .luxury-button {
+    @apply inline-flex items-center justify-center px-8 py-4 text-sm uppercase tracking-widest font-semibold transition-all duration-300 border;
+  }
+
+  .luxury-button-primary {
+    @apply bg-primary text-white border-primary hover:bg-white hover:text-primary shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30;
+  }
+
+  .luxury-button-outline {
+    @apply bg-transparent text-white border-white hover:bg-white hover:text-secondary;
+  }
+  
+  .luxury-button-dark {
+    @apply bg-secondary text-primary border-secondary hover:bg-transparent hover:text-secondary;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl text-center mb-4 text-secondary font-medium;
+  }
+
+  .section-subtitle {
+    @apply text-center text-muted-foreground max-w-2xl mx-auto mb-12 md:mb-16 font-serif-text italic text-lg;
+  }
+}

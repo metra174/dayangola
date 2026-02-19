@@ -1,0 +1,144 @@
+Perfeito. Vou te entregar um prompt bem estruturado para você usar no Lovable, Framer, Webflow, Vercel AI ou qualquer gerador de landing page com IA.
+
+A ideia é posicionar a **DayAngola** como marca premium de casamentos clássicos e sofisticados em Luanda.
+
+---
+
+## ✅ PROMPT PARA CRIAÇÃO DA LANDING PAGE
+
+Crie uma landing page elegante, sofisticada e visualmente luxuosa para a empresa **DayAngola**, especializada em decoração e buffet para casamentos clássicos em Luanda, Angola.
+
+A identidade visual deve transmitir:
+
+* Luxo
+* Sofisticação
+* Exclusividade
+* Casamento clássico europeu
+* Tons dourado, bege, branco e preto
+* Tipografia refinada (estilo serif elegante para títulos e sans-serif leve para textos)
+
+A landing page deve conter:
+
+---
+
+### 1️⃣ HERO SECTION (Impacto inicial)
+
+Imagem de fundo: salão luxuoso de casamento com lustres de cristal, iluminação dourada, passarela espelhada e decoração clássica.
+
+Título forte:
+**Casamentos Clássicos com Elegância e Sofisticação**
+
+Subtítulo:
+Transformamos o seu grande dia em uma experiência memorável com decoração requintada e serviço de buffet premium.
+
+Botões:
+
+* Solicitar Orçamento (WhatsApp)
+* Ver Portfólio
+
+---
+
+### 2️⃣ SOBRE A DAYANGOLA
+
+Pequeno texto institucional:
+
+A DayAngola é especializada na criação de ambientes luxuosos para casamentos clássicos. Trabalhamos com decoração de alto padrão e buffet refinado, garantindo um evento sofisticado, organizado e inesquecível.
+
+Localização:
+📍 Talatona – Luanda, Angola
+
+---
+
+### 3️⃣ O QUE OFERECEMOS
+
+Blocos com ícones elegantes:
+
+• Decoração Clássica de Luxo
+• Lustres e Iluminação Premium
+• Mesa de Honra Personalizada
+• Serviço de Buffet (sem bebidas)
+• Planejamento para eventos a partir de 100 convidados
+
+---
+
+### 4️⃣ PACOTE PARAÍSO
+
+Seção destacada com fundo dourado suave:
+
+**Pacote Paraíso**
+Decoração completa + Buffet sofisticado
+Válido para eventos com mínimo de 100 convidados
+
+Botão:
+Solicitar Proposta
+
+---
+
+### 5️⃣ GALERIA
+
+Grid de fotos de:
+
+* Salão decorado
+* Lustres
+* Mesas longas clássicas
+* Entrada dos noivos
+* Passarela espelhada
+
+Estilo clean, com efeito hover elegante.
+
+---
+
+### 6️⃣ PROVA SOCIAL
+
+Depoimentos fictícios elegantes (exemplo):
+
+"Foi o casamento dos nossos sonhos. Cada detalhe impecável."
+"Luxo, organização e profissionalismo."
+
+---
+
+### 7️⃣ CHAMADA FINAL
+
+Seção impactante:
+
+Pronto para viver o casamento dos seus sonhos?
+
+Botão grande verde:
+Falar no WhatsApp
+
+Números:
+925 909 642
+951 896 255
+
+---
+
+### 8️⃣ RODAPÉ
+
+DayAngola
+Especialistas em Casamentos Clássicos
+Talatona – Luanda, Angola
+
+Botões sociais
+Link direto para WhatsApp
+
+---
+
+## 🔥 Extras que devem ser implementados
+
+* Design responsivo (mobile first)
+* Animações suaves ao rolar a página
+* Integração direta com WhatsApp
+* Botões fixos flutuantes
+* Carregamento rápido
+* Layout minimalista, mas luxuoso
+
+---
+
+Se quiser, posso agora:
+
+* Criar a versão em HTML pronta para usar
+* Criar versão otimizada para anúncios pagos
+* Criar estrutura estratégica para converter mais clientes
+* Criar versão ultra premium para posicionamento de alto valor
+
+Qual direção você quer seguir?
